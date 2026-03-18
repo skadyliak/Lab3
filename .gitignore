@@ -1,0 +1,11 @@
+.terraform/
+.terraform.lock.hcl
+
+*.tfvars
+
+key
+key.pub
+
+
+*.docx
+*.pdf
